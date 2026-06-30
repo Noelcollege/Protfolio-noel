@@ -426,7 +426,7 @@ form textarea {
     transition: 0.3s;
 }
 
-@media (max-width:1070px) {
+@media (max-width:1024px) {
 
     .header {
         position: fixed;
