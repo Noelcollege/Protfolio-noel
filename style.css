@@ -40,13 +40,6 @@ body {
     cursor: pointer;
     z-index: 101;
 }
-#menu-icon {
-    display: none;
-    font-size: 32px;
-    color: white;
-    cursor: pointer;
-    z-index: 101;
-}
 
 .navbar {
     display: flex;
@@ -436,7 +429,7 @@ form textarea {
 @media (max-width:1070px) {
 
     .header {
-        position: relative;
+        position: fixed;
         padding: 15px 5%;
     }
 
@@ -494,24 +487,24 @@ form textarea {
 
 /* Blur the whole page when menu is open */
 body.menu-open section,
-body.menu-open footer{
+body.menu-open footer {
     filter: blur(5px);
     transition: filter .3s ease;
 }
 
 /* Prevent clicking while blurred */
 body.menu-open section,
-body.menu-open footer{
-    pointer-events:none;
+body.menu-open footer {
+    pointer-events: none;
 }
 
 /* Keep header and menu above everything */
-.header{
-    z-index:1000;
+.header {
+    z-index: 1000;
 }
 
-.navbar{
-    z-index:1001;
+.navbar {
+    z-index: 1001;
 }
 
 @media (max-width:480px) {
