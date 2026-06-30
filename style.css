@@ -17,7 +17,7 @@ body {
     top: 0;
     left: 0;
     width: 100%;
-    padding: 16px 10%;
+    padding:16px 6%;
     background: rgba(0, 0, 0, 0.8);
     display: flex;
     justify-content: space-between;
@@ -44,7 +44,7 @@ body {
 .navbar {
     display: flex;
     align-items: center;
-    gap: 22px;
+    gap: 16px;
 }
 
 .navbar.active {
@@ -54,7 +54,7 @@ body {
 .navbar a {
     color: white;
     text-decoration: none;
-    font-size: 17px;
+    font-size: 16px;
     transition: 0.3s;
 }
 
@@ -426,63 +426,60 @@ form textarea {
     transition: 0.3s;
 }
 
-@media (max-width:1070px) {
+@media (max-width:950px) {
 
-    .header {
-        position: fixed;
-        padding: 15px 5%;
+    .header{
+        padding:15px 5%;
     }
 
-    #menu-icon {
-        display: block;
-        font-size: 32px;
-        cursor: pointer;
+    #menu-icon{
+        display:block;
     }
 
-    .navbar {
-        position: absolute;
-        top: 75px;
-        left: 50%;
-        transform: translateX(-50%);
-
-        width: 100%;
-
-        display: none;
-        flex-direction: column;
-        align-items: center;
-        gap: 15px;
-
-        z-index: 99;
+    .navbar{
+        position:absolute;
+        top:75px;
+        left:50%;
+        transform:translateX(-50%);
+        width:100%;
+        display:none;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+        z-index:99;
     }
 
-    .navbar.active {
-        display: flex;
+    .navbar.active{
+        display:flex;
     }
 
-    .navbar a {
-        font-size: 22px;
-        font-weight: 500;
-        text-align: center;
+    .navbar a{
+        font-size:22px;
     }
 
-    .home {
-        flex-direction: column-reverse;
-        text-align: center;
-        gap: 40px;
+}
+
+@media (max-width:850px){
+
+    .home{
+        flex-direction:column-reverse;
+        text-align:center;
+        gap:40px;
     }
 
     .home-content,
     .home-img,
     .about-content,
     form,
-    .card {
-        width: 100%;
+    .card{
+        width:100%;
     }
 
-    .home-img img {
-        width: 250px;
-        height: 250px;
+    .home-img img{
+        width:250px;
+        height:250px;
     }
+
 }
 
 /* Blur the whole page when menu is open */
